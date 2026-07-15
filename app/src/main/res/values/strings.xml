@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مدیریت مشتریان</string>
+    <string name="add_customer">افزودن مشتری</string>
+    <string name="edit_customer">ویرایش مشتری</string>
+    <string name="customer_details">جزئیات مشتری</string>
+    <string name="search_customers">جستجوی مشتری…</string>
+    <string name="no_customers_yet">هنوز مشتری‌ای ثبت نشده است.\nبرای افزودن، دکمهٔ + را بزنید.</string>
+    <string name="no_search_results">نتیجه‌ای یافت نشد.</string>
+    <string name="full_name">نام و نام خانوادگی</string>
+    <string name="phone">شماره تماس</string>
+    <string name="email">ایمیل</string>
+    <string name="company">شرکت</string>
+    <string name="address">آدرس</string>
+    <string name="notes">یادداشت</string>
+    <string name="status">وضعیت</string>
+    <string name="save">ذخیره</string>
+    <string name="cancel">انصراف</string>
+    <string name="delete">حذف</string>
+    <string name="edit">ویرایش</string>
+    <string name="back">بازگشت</string>
+    <string name="call">تماس</string>
+    <string name="sms">پیامک</string>
+    <string name="field_required">این فیلد الزامی است</string>
+    <string name="delete_customer_title">حذف مشتری</string>
+    <string name="delete_customer_message">آیا از حذف «%1$s» مطمئن هستید؟ این عملیات قابل بازگشت نیست.</string>
+</resources>
